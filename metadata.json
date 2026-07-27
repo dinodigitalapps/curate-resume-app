@@ -1,0 +1,8 @@
+{
+  "name": "OnePage Resume Studio",
+  "description": "Transform any resume into an ultra-desirable, ATS-optimized single-page PDF with live preview, drag & drop section reordering, and instant keyword optimization.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
