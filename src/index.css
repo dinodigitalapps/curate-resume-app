@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #F5F5F3;
+    color: #1A1A1A;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+  }
+}
+
+/* ========================================================= */
+/* ATS-COMPLIANT HIGH-FIDELITY PRINT & PDF EXPORT STYLES    */
+/* ========================================================= */
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 0 !important;
+  }
+
+  html, body {
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    overflow: visible !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide app wrappers and non-printable elements */
+  header,
+  nav,
+  aside,
+  footer,
+  .print\:hidden {
+    display: none !important;
+  }
+
+  /* Force printable container to fill 1 page cleanly without margins or overflows */
+  #resume-printable-area,
+  #resume-paper-canvas {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 8.5in !important;
+    height: 11in !important;
+    max-width: 8.5in !important;
+    max-height: 11in !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    transform: none !important;
+    background: #ffffff !important;
+    overflow: hidden !important;
+    page-break-inside: avoid !important;
+    page-break-after: avoid !important;
+    break-inside: avoid !important;
+    break-after: avoid !important;
+  }
+}
